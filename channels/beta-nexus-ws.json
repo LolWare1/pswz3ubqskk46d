@@ -1,11 +1,11 @@
 {
-  "version": "4.1.1",
-  "notes": "4.1.1 - Correct and faster server regions\n\n- Fix wrong countries in the Region column, such as Paris shown as Amsterdam, or Tokyo and Singapore shown as Portland.\n- With \"Most to fewest players\", load the regions of the servers on screen first instead of servers that already left the page.\n- Wait for the time Roblox asks for when it limits requests, instead of showing errors or an incomplete server list. After several refreshes in a row, the rest of the list can take up to one minute.\n- Some city names changed, such as \"Frankfurt am Main\" to \"Frankfurt\". If a saved region filter shows no servers, select the region again.\n- Accounts and settings are kept. The updater backs up user data before installation.\n",
-  "pub_date": "2026-12-31T18:08:34.861184Z",
+  "version": "4.1.2",
+  "notes": "4.1.2 - Search servers by region\n\n- Search by region in the server list: choose a country, and a city if you want, then click the round button next to Region. The search stops after five more matching servers, or when you click the button again.\n- The search also covers servers that load after it starts.\n- Each region appears as soon as it is known, instead of waiting for the 30 servers of the page.\n- Regions already found are remembered for up to 6 hours, including after closing the app.\n- The server list stays usable in small windows.\n- The other screens, such as account arrangement, themes, wallpaper and settings, are unchanged. Accounts and settings are kept. The updater backs up user data before installation.\n",
+  "pub_date": "2026-12-31T18:32:53.530855Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSVRQRW8rS1k0blNIRnRTNzN0Rnl4LzhqV0xpZjJ0WE5VZDdtOEJTRjFEMGNRUlhDM1JUdityTUpDNTRTNzd2SFoyN1IxR045ajZKZVNwTGJ3K1RTR0ZhU2FIaVVGRndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzQwNDM4CWZpbGU6Um9ibG94IEFjY291bnQgTWFuYWdlcl80LjEuMV94NjQtc2V0dXAuZXhlCkdLMWwxTWpCeFh6YU44RkJmUnZQNzd5MmhWMUJRRmlBeUtyb0dPdDRrc0NLVXJIaG9ZdDROZEJCNHVZYnhlUnlPOTdiVnFTZzNxcUdpVytIVGJnZER3PT0K",
-      "url": "https://github.com/LolWare1/pswz3ubqskk46d/releases/download/v4.1.1-beta-nexus-ws/setup-4.1.1-nexus-ws.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSVRQRW8rS1k0bmZQVW5lMU1QVTFiM3lSRU00ZG5kQk5LWU5BbjVaUVg2UGZ5NHFEaDFSRlNZVDUrVUhmNVFuTS9iTHFqMDFlbUh6TUtPYmczMnFwUlhLVThmSC9WblFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzQxOTMxCWZpbGU6Um9ibG94IEFjY291bnQgTWFuYWdlcl80LjEuMl94NjQtc2V0dXAuZXhlCnBLUDVTeDJ0Q2x3eVprN0ZxcFQ2cG1rdHpDVmQrMUlTWElqZ05TYXdqZ3RuUDZxKzNVTzRjaEVGeWhnb3RxNnJpZzltV3JzMVN5WDRic1NKZ2p3eUF3PT0K",
+      "url": "https://github.com/LolWare1/pswz3ubqskk46d/releases/download/v4.1.2-beta-nexus-ws/setup-4.1.2-nexus-ws.exe"
     }
   }
 }
